@@ -34,3 +34,4 @@ def divisors(m:int)-> list[int]:
 
 print(divisors(360))
     
+#I have t keeep in mind that I need to write a longer code just to become better and for the sake of practice.  should get a project to try out
