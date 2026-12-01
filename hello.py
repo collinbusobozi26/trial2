@@ -18,6 +18,9 @@ print(collatz_sequence(7))
 
 print("The next line is a result of the divisors function")
 print("")
+
+
+
 #The following lines have been writen directly into the file from Github
 def divisors(m:int)-> list[int]:
     """List of all divisors of m, in increasing order."""

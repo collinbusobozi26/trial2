@@ -18,3 +18,4 @@ Aspect ratio: 9:16 vertical.
 Duration: 14 seconds.
 Style: photorealistic 3D mechanical engineering animation.
 Ignore this I was checking the two way working system of Git
+Surely I do not believe that I can redo the process of git pull and setting it up for use on a different device. Fortunately it has worked for now!
